@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Palette (Figma Variables) */
+  --color-white: #ffffff;
+  --color-gray: #1c1c1c;
+  --color-green: #4baf0a;
+
+  /* Surface Tokens (Light / Dark Bands & Glass) */
+  --surface-light: var(--color-white);
+  --surface-dark: var(--color-gray);
+  --surface-nav-glass: rgba(255, 255, 255, 0.72);
+
+  /* Ink / Text Tokens */
+  --ink-primary: var(--color-gray);
+  --ink-inverse: var(--color-white);
+  --ink-muted: rgba(28, 28, 28, 0.7);
+  --ink-inverse-muted: rgba(255, 255, 255, 0.7);
+
+  /* Green Accent Tokens */
+  --accent-green: var(--color-green);
+  --accent-green-soft: rgba(75, 175, 10, 0.1);
+  --accent-green-border: rgba(75, 175, 10, 0.25);
+
+  /* Spacing & Layout Tokens */
+  --nav-height: 99.5px;
+  --nav-padding-x: 4rem; /* 64px */
+  --nav-padding-y: 1.5rem; /* 24px */
+  --nav-link-gap: 2.5rem; /* 40px */
+  --section-padding-x: 4rem; /* 64px */
+  --container-max: 1920px;
+  --pattern-cell-size: 100px;
+
+  /* Default Document Surface */
+  --background: var(--surface-light);
+  --foreground: var(--ink-primary);
+}
+
+@theme inline {
+  /* Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-green: var(--accent-green);
+  --color-brand-green-soft: var(--accent-green-soft);
+  --color-brand-green-border: var(--accent-green-border);
+  --color-surface-light: var(--surface-light);
+  --color-surface-dark: var(--surface-dark);
+  --color-ink: var(--ink-primary);
+  --color-ink-inverse: var(--ink-inverse);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-inverse-muted: var(--ink-inverse-muted);
+
+  /* Typography */
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  /* Spacing */
+  --spacing-nav-h: var(--nav-height);
+  --spacing-section-x: var(--section-padding-x);
+  --spacing-nav-gap: var(--nav-link-gap);
+  --container-canvas: var(--container-max);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Fraunces stylistic & variable axis defaults from Figma */
+.font-display-editorial {
+  font-family: var(--font-display);
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-feature-settings: "ss01" 1;
+}
